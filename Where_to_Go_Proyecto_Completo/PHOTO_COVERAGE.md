@@ -1,6 +1,6 @@
 # Where to Go — Cobertura de fotos auténticas por lugar
 
-**Actualizado:** 2026-12-30T17:53:33.070987+00:00
+**Actualizado:** 2026-12-31T18:00:27.199990+00:00
 
 - Lugares registrados en el catálogo nacional: **44,696**
 - Fotos principales acreditadas en el directorio nacional: **62**
